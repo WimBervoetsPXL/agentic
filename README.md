@@ -32,6 +32,7 @@ apm install pxl-grpro/agentic/skills/validate-chapter
 apm install pxl-grpro/agentic/skills/generate-objectives
 apm install pxl-grpro/agentic/skills/generate-questions
 apm install pxl-grpro/agentic/skills/generate-labo
+apm install pxl-grpro/agentic/skills/generate-test
 ```
 
 ### Update
